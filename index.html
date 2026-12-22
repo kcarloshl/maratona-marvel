@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maratona Marvel</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header><h1>Maratona Marvel</h1><p>Filmes e séries da Marvel. Marque o que você já viu.</p></header>
+<nav>
+<div>
+<button id="lan" aria-pressed="true">Ordem de lançamento</button>
+<button id="cro" aria-pressed="false">Ordem da história</button>
+<button id="pend" aria-pressed="false">Só o que falta</button>
+<select id="uni" aria-label="Universo"><option value="">Todos os universos</option><option value="mcu">MCU</option><option value="xmen">X-Men</option><option value="aranha">Homem-Aranha (Sony)</option><option value="outros">Outros</option><option value="tv">Séries fora do MCU</option><option value="anim">Animações</option></select>
+<span id="conta" aria-live="polite"></span>
+</div>
+<div><div id="fita"><i></i></div><div class="furos"></div></div>
+</nav>
+<main><ol id="lista"></ol></main>
+<script src="dados.js?v=3"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>

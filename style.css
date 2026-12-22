@@ -1,0 +1,30 @@
+:root{--sala:#17111c;--poltrona:#251b2c;--tela:#f4efe8;--fumaca:#a898ac;--letreiro:#f0b84b}
+*{box-sizing:border-box;margin:0}
+body{background:var(--sala);color:var(--tela);font:15px/1.4 Figtree,system-ui,sans-serif}
+main,header,nav>div{max-width:1100px;margin:auto;padding:0 16px}
+header{padding-top:40px;padding-bottom:12px}
+h1{font:800 clamp(44px,9vw,88px)/.95 "Big Shoulders Display",Impact,sans-serif}
+header p{color:var(--fumaca);margin-top:8px}
+nav{position:sticky;top:0;background:var(--sala);z-index:2;padding:12px 0}
+nav>div{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{font:600 14px Figtree,system-ui,sans-serif;color:var(--tela);background:var(--poltrona);border:0;border-radius:99px;padding:9px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--letreiro);color:var(--sala)}
+button:focus-visible{outline:2px solid var(--tela);outline-offset:2px}
+#conta{margin-left:auto;color:var(--fumaca)}
+#fita{height:14px;margin:12px auto 0;background:var(--poltrona)}
+#fita i{display:block;height:100%;width:0;background:var(--letreiro)}
+.furos{height:6px;background:repeating-linear-gradient(90deg,var(--poltrona) 0 8px,transparent 8px 16px);margin-top:3px}
+ol{list-style:none;padding:12px 0 48px;display:grid;gap:28px 16px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.capa{position:relative;aspect-ratio:2/3;background:var(--poltrona);border-radius:4px;overflow:hidden;display:grid;place-items:center;text-align:center;padding:10px;font:800 24px "Big Shoulders Display",Impact,sans-serif}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h2{font-size:15px;margin:8px 0 2px}
+li p{color:var(--fumaca);font-size:13px;margin-bottom:8px}
+li button{width:100%}
+.visto img{filter:grayscale(1) brightness(.4)}
+.visto .capa::after{content:"Visto";position:absolute;font-size:36px;color:var(--letreiro);border:3px solid;padding:0 14px;transform:rotate(-12deg)}
+select{font:600 14px Figtree,system-ui,sans-serif;color:var(--tela);background:var(--poltrona);border:0;border-radius:99px;padding:9px 12px}
+li a{display:block;color:var(--letreiro);font-size:13px;margin-bottom:8px}
+.pulado img{filter:grayscale(1) brightness(.3)}
+.pulado h2,.pulado p{opacity:.6}
+li button.nao{margin-top:6px;background:transparent;border:1px solid var(--poltrona);color:var(--fumaca)}
+li button.nao[aria-pressed=true]{background:var(--poltrona);color:var(--tela)}
