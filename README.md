@@ -1,4 +1,4 @@
-# 🎬 Maratona Marvel
+# Maratona Marvel
 
 Página web minimalista, com visual de cinema, para acompanhar os filmes e séries da Marvel que você já assistiu.
 
